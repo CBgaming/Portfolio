@@ -33,7 +33,7 @@
     <a class="back" href="../projects.html">&larr; All projects</a>
     <p class="eyebrow">Team of 6 &middot; University module &middot; Early 2026</p>
     <h1>Butterfly Effect</h1>
-    <p class="pitch"><span class="ph">[Placeholder]</span></p>
+    <p class="pitch"><span class="ph">Butterfly Effect is a single-player, story-driven puzzle game built around time-shifting mechanics</span></p>
     <ul class="tags">
       <li class="tag hot">Unreal Engine</li><li class="tag">Blueprints</li><li class="tag">Story &amp; puzzles</li><li class="tag">Time shifting</li><li class="tag">Team lead</li>
     </ul>
@@ -49,7 +49,7 @@
 
       <h2>About the game</h2>
       <p>Butterfly Effect is a single-player, story-driven puzzle game built around time-shifting mechanics. It was made in Unreal Engine with Blueprint visual scripting by a team of six for a university module in early 2026.</p>
-      <p><span class="ph">[Placeholder]</span></p>
+      <p><span class="ph"></span></p>
 
       <h2>My role</h2>
       <p>I took the lead on this project and kept the team organised, and I also covered most of the game's development myself:</p>
@@ -64,7 +64,10 @@
       <div class="highlight">
         <h3>The LiDAR gun system</h3>
         <p>The LiDAR gun is the system I'm proudest of, and I optimised it very well.</p>
-        <p><span class="ph">[Explain how the LiDAR gun works and how I optimised it. Include before and after performance numbers.]</span></p>
+        <p><span class="ph">
+    The scanner fires roughly 100 random raycasts within an adjustable circular spread to map out dark environments. Each hit spawns an unlit, always-visible dot that changes colour based on what it hits—red for monsters, blue for objectives, and white for standard geometry.
+    Originally, every dot was spawned with active collisions, physics interactions, and dynamic shadow casting, causing heavy lag at around 1,000 dots. By stripping out unnecessary collision checks, environmental interactions, and shadow casting on the spawned points, I scaled the system to smoothly render 100,000 to 1,000,000 dots before any noticeable frame drops occur.
+</span></p>
       </div>
 
       <h2>The team</h2>

@@ -33,7 +33,7 @@
             <a class="back" href="../projects.html">&larr; All projects</a>
             <p class="eyebrow">Solo project &middot; University module &middot; Late 2025 &ndash; Early 2026</p>
             <h1>Third Person Vehicle Demo</h1>
-            <p class="pitch">A third-person vehicle demo built in Unity with C#.</p>
+            <p class="pitch">A third-person vehicle demo built in Unity with C# featuring tanks and destruction physics.</p>
             <ul class="tags">
                 <li class="tag hot">Unity</li>
                 <li class="tag">C#</li>
@@ -46,22 +46,26 @@
 
             <div class="main-col">
                 <!-- VIDEO: replace the placeholder below with a YouTube embed, for example:
-                <iframe class="video-embed" src="https://www.youtube.com/embed/MY_VIDEO_ID" title="Third Person Vehicle Demo gameplay" allowfullscreen></iframe>
-                -->
+    <iframe class="video-embed" src="https://www.youtube.com/embed/MY_VIDEO_ID" title="Third Person Vehicle Demo gameplay" allowfullscreen></iframe>
+    -->
                 <div class="media-ph">Gameplay video placeholder<small>Replace with a YouTube embed (see the comment in this file)</small></div>
 
                 <h2>About the game</h2>
-                <p>Third Person Vehicle Demo is a third-person vehicle game built in Unity with C#. I made it on my own for a university module at Anglia Ruskin, and it focuses on the vehicle physics and handling.</p>
-                <p><span class="ph">[Placeholder]</span></p>
+                <p>Third Person Vehicle Demo is a third-person vehicle game with cars and tanks built in Unity with C#. I made it on my own for a university module at Anglia Ruskin, and it focuses on the vehicle physics, tanks systems and destruction physics.</p>
+                <p><span class="ph"></span></p>
 
                 <h2>What I'm proud of</h2>
                 <div class="highlight">
                     <h3>Vehicle physics</h3>
-                    <p><span class="ph">[Describe how the vehicle physics work: acceleration, braking, steering, and other mechanics I implemented.]</span></p>
+                    <p><span class="ph">I'm particularly proud of the vehicle physics system, as it allows different vehicles to have their own driving characteristics while still using the same underlying vehicle framework. I worked on acceleration, braking, steering and suspension behaviour, as well as supporting front-wheel, rear-wheel and all-wheel drive. Having adjustable vehicle statistics means I can change how each vehicle drives without needing to create a completely separate movement system.</span></p>
                 </div>
                 <div class="highlight">
-                    <h3>Handling</h3>
-                    <p><span class="ph">[Describe how the vehicle handling feels: responsiveness, stability, and other aspects of the driving experience.]</span></p>
+                    <h3>Tank Systems</h3>
+                    <p><span class="ph">Another part I'm proud of is the tank system, particularly the turret aiming and firing mechanics. I created a system where the turret can rotate independently of the vehicle, with different aiming indicators showing where the player is aiming, where the gun is pointing and where the shell is predicted to land. I also added different ammunition types, an ammunition selection system and an autocannon option, helping make the tanks feel more developed than ordinary vehicles.</span></p>
+                </div>
+                <div class="highlight">
+                    <h3>Destructible environments</h3>
+                    <p><span class="ph">I'm also proud of the destructible environment system. I created walls using individual bricks, each with its own collider and Rigidbody, allowing them to break apart when hit by projectiles or driven into by vehicles. Nearby bricks can also become loose and fall, creating a more interactive environment than simply having objects disappear when damaged. I particularly like this feature because it makes the vehicles feel as though they have a physical effect on the world around them.</span></p>
                 </div>
 
                 <h2>Screenshots</h2>
